@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+/*#road{
+    display: flex;
+    justify-self: center;
+    width: 400px;
+    height: 620px;
+    outline: 1px solid black;
+    background-color: blue;
+    margin-right: 30px;
+    
+}*/
+#airplane{
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    width: 60px;
+    position:absolute;
+    z-index: 1;
+     margin-top:500px ;
+    margin-left: ;
+}
+#racecar{
+    width: 50px;
+    position:absolute;
+    z-index: 1;
+    margin-top:500px ;
+    margin-left: ;
+
+}
+#roadtrack{
+    display: flex;
+  /*justify-self: center;*/
+    position:relative;
+    z-index: 0;
+    width: 600px;
+    height: 600px;
+}
+#roadi{
+    display: flex;
+    justify-content: center;
+
+}
+#left{
+    background-color: blue;
+    width: 150px;
+    height: 50px;
+    border-radius: 50px;
+    border:yellow solid 2px;
+    color: white;
+    font-size: 2rem;
+
+}
+#right{
+    background-color: blue;
+     width: 150px;
+    height: 50px;
+    border-radius: 50px;
+    border:yellow solid 2px;
+     color: white;
+    font-size: 2rem;
+}
+#buttons{
+    display: flex;
+    justify-self: center;
+    gap:400px;
+    margin-top: -120PX;
+    position: relative;
+    z-index: 3;
+}
+#hey{
+    background:linear-gradient(to right, #fa5204,#f3f704,#fa5204) ;
+    width: 60px;
+    height: 30px;
+    border: 2px solid rgb(119, 11, 243);
+    border-radius: 5px;
+    color: white;
+    font-size: 12px;
+
+
+}
